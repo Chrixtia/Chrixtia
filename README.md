@@ -17,7 +17,7 @@
 <!-- TECH STACK SECTION -->
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,mongodb,expressjs,npm,discordjs,python,lua,arduino,html,css&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,typescript,mongodb,expressjs,npm,discordjs,python,lua,arduino,html,css&theme=dark" alt="Tech Stack" />
 </p>
 
 ---
