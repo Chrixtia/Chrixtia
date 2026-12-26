@@ -22,16 +22,16 @@ def metrics(html):
 
 def render(total, end, recent):
     lines = [
-        f'<text x="32" y="134" font-size="62" font-weight="700" letter-spacing="-2">{total:,}</text>',
-        '<text x="34" y="170" font-size="23" fill="#dbeaff">Contributions · 1 year</text>',
-        f'<text x="34" y="205" font-size="21" fill="#aed0ff">Through {end:%b %d, %Y}</text>',
+        f'<text x="32" y="134" font-size="62" font-weight="600" letter-spacing="-.28">{total:,}</text>',
+        '<text x="34" y="170" font-size="23" fill="#1d1d1f">Yearly contributions</text>',
+        f'<text x="34" y="205" font-size="21" fill="#515154">Through {end:%b %d, %Y}</text>',
     ]
     peak = max(1, max(recent))
     for index, count in enumerate(recent):
         height = max(4, round(116 * count / peak))
-        fill = 'url(#bars)' if count else '#52678c'
+        fill = '#7a7a7a' if count else '#d2d2d7'
         if count and count == peak:
-            fill = '#ffdb78'
+            fill = '#1d1d1f'
         lines.append(f'<rect x="{344 + index * 28}" y="{169-height}" width="18" height="{height}" rx="9" fill="{fill}"><title>{count} contributions</title></rect>')
     return '\n'.join(lines)
 

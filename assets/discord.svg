@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 82" width="310" height="82" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
-<linearGradient id="frost" x2=".7" y2="1">
-  <stop stop-color="#243853" stop-opacity=".89"/>
-  <stop offset="1" stop-color="#111e35" stop-opacity=".87"/>
-</linearGradient>
-<rect x="1" y="1" width="308" height="80" rx="40" fill="url(#frost)" stroke="#a9cbff" stroke-opacity=".18" stroke-width="1.4"/>
-<path transform="translate(74 25) scale(1.15)" d="M5 20L3 25 11 22C31 25 31 2 14 2 2 2 -2 13 5 20ZM9 12H9.2M14 12H14.2M19 12H19.2" fill="none" stroke="#bddeff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="121" y="51" font-size="28" font-weight="600">Discord</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="44" viewBox="0 0 92 44" font-family="SF Pro Display, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" text-anchor="middle" fill="#1d1d1f">
+<style>
+  svg { color: #0066cc }
+  @media (prefers-color-scheme: dark) { svg { color: #2997ff } }
+</style>
+<text x="39" y="28" font-size="17" letter-spacing="-.374" fill="currentColor">Discord</text>
+<path d="M77 17l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
 </svg>
