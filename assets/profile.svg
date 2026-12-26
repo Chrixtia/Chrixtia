@@ -1,14 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="254" viewBox="0 0 960 254" font-family="SF Pro Display, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" text-anchor="middle" fill="#1d1d1f">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 262" width="960" height="262" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
 <style>
   @media (prefers-reduced-motion: no-preference) {
-    g { animation: settle .75s ease-out; }
-    @keyframes settle { from { transform: translateY(5px); opacity: .65 } }
+    .terminal { animation: settle 1.1s ease-out; }
+    @keyframes settle { from { transform: translateY(7px); opacity: .72; } }
   }
 </style>
-<rect width="100%" height="100%" fill="#f5f5f7"/>
-<g>
-  <text x="480" y="65" font-size="17" font-weight="600">@Chrixtia</text>
-  <text x="480" y="139" font-size="56" font-weight="600" letter-spacing="-.28">Christian V.</text>
-  <text x="480" y="187" font-size="28" letter-spacing=".196">Backend Developer</text>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".25">
+    <stop stop-color="#03060c" stop-opacity=".96"/>
+    <stop offset=".62" stop-color="#0a1428" stop-opacity=".93"/>
+    <stop offset="1" stop-color="#122848" stop-opacity=".9"/>
+  </linearGradient>
+  <radialGradient id="mist">
+    <stop stop-color="#3975c4" stop-opacity=".7"/>
+    <stop offset="1" stop-color="#4888ff" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect x="1" y="1" width="958" height="260" rx="36"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="960" height="262" fill="url(#sky)"/>
+  <ellipse cx="790" cy="45" rx="316" ry="260" fill="url(#mist)" opacity=".55"/>
+  <text x="482" y="181" font-size="208" font-weight="900" letter-spacing="-17" stroke="#b4ceff" stroke-opacity=".26" stroke-width="1.4" fill="none">CV.</text>
+  <path d="M31 62V26H68M929 137V171H895" stroke="#00d2df" stroke-width="2" fill="none"/>
+  <text x="54" y="65" fill="#ffec26" font-family="monospace" font-weight="bold" letter-spacing="1.4" font-size="24">@Chrixtia</text>
+  <text x="48" y="149" font-size="79" letter-spacing="-3" font-weight="700">Christian V.</text>
+  <rect y="185" width="960" height="49" fill="#00cedc"/>
+  <text x="52" y="219" fill="#03070d" font-size="27" font-weight="800" letter-spacing="1.2">BACKEND DEVELOPER</text>
+  <path d="M888 198l12 12-12 12M904 198l12 12-12 12" fill="none" stroke="#051127" stroke-width="4"/>
+</g>
+<g transform="translate(33 0)">
+<g class="terminal">
+  <rect x="694" y="65" width="148" height="148" rx="38" fill="#00d2df"/>
+  <rect x="689" y="60" width="148" height="148" rx="38" fill="#101f3a" fill-opacity=".94" stroke="#c4e6ff" stroke-opacity=".34" stroke-width="2"/>
+  <path d="M727 104L761 134 727 164" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M772 164H803" stroke="#ffed27" stroke-width="11" stroke-linecap="round"/>
+</g>
 </g>
 </svg>
