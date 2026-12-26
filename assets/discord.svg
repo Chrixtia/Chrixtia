@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 82" width="310" height="82" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+<linearGradient id="surface" x2="0" y2="1"><stop offset="0.00" stop-color="#263958"/><stop offset="1.00" stop-color="#17263f"/></linearGradient>
+<rect x="1" y="1" width="308" height="80" rx="40" fill="url(#surface)" stroke="#435877"/>
+<path transform="translate(74 25) scale(1.15)" d="M5 20L3 25 11 22C31 25 31 2 14 2 2 2 -2 13 5 20ZM9 12H9.2M14 12H14.2M19 12H19.2" fill="none" stroke="#96caff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="121" y="51" font-size="30" font-weight="600">Discord</text>
+</svg>

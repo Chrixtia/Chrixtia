@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" width="960" height="304" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+<linearGradient id="base" x2="0" y2="1"><stop offset="0.00" stop-color="#192945"/><stop offset="1.00" stop-color="#101c31"/></linearGradient>
+<g transform="translate(0 0)">
+  <linearGradient id="icon0" x2="0" y2="1"><stop offset="0.00" stop-color="#348aff"/><stop offset="1.00" stop-color="#134acc"/></linearGradient>
+
+  <rect x="1" y="1" width="306" height="302" rx="30" fill="url(#base)" stroke="#344865"/>
+  <rect x="24" y="22" width="46" height="46" rx="13" fill="url(#icon0)"/>
+  <path transform="translate(33 31)" d="M3 3H25V11H3ZM3 17H25V25H3ZM7 7H8M7 21H8" stroke="white" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="84" y="54" font-size="26" font-weight="600" letter-spacing="-.7">Backend</text>
+  <text x="28" y="117" font-size="22" fill="#d8e7ff">Node.js</text>
+  <path d="M28 136H280" stroke="#304059"/>
+  <text x="28" y="170" font-size="22" fill="#d8e7ff">Express</text>
+  <path d="M28 189H280" stroke="#304059"/>
+  <text x="28" y="223" font-size="22" fill="#d8e7ff">MongoDB</text>
+  <path d="M28 242H280" stroke="#304059"/>
+  <text x="28" y="276" font-size="22" fill="#d8e7ff">discord.js</text>
+</g>
+<g transform="translate(326 0)">
+  <linearGradient id="icon1" x2="0" y2="1"><stop offset="0.00" stop-color="#58caff"/><stop offset="1.00" stop-color="#146bb8"/></linearGradient>
+
+  <rect x="1" y="1" width="306" height="302" rx="30" fill="url(#base)" stroke="#344865"/>
+  <rect x="24" y="22" width="46" height="46" rx="13" fill="url(#icon1)"/>
+  <path transform="translate(33 31)" d="M8 7L1 14 8 21M20 7L27 14 20 21M17 3L11 25" stroke="white" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="84" y="54" font-size="26" font-weight="600" letter-spacing="-.7">Languages</text>
+  <text x="28" y="117" font-size="22" fill="#d8e7ff">TypeScript</text>
+  <path d="M28 136H280" stroke="#304059"/>
+  <text x="28" y="170" font-size="22" fill="#d8e7ff">JavaScript</text>
+  <path d="M28 189H280" stroke="#304059"/>
+  <text x="28" y="223" font-size="22" fill="#d8e7ff">Python</text>
+  <path d="M28 242H280" stroke="#304059"/>
+  <text x="28" y="276" font-size="22" fill="#d8e7ff">Lua</text>
+</g>
+<g transform="translate(652 0)">
+  <linearGradient id="icon2" x2="0" y2="1"><stop offset="0.00" stop-color="#ffcf59"/><stop offset="1.00" stop-color="#eb870b"/></linearGradient>
+
+  <rect x="1" y="1" width="306" height="302" rx="30" fill="url(#base)" stroke="#344865"/>
+  <rect x="24" y="22" width="46" height="46" rx="13" fill="url(#icon2)"/>
+  <path transform="translate(33 31)" d="M2 4H26V24H2ZM2 11H26M7 8H7.2M11 8H11.2" stroke="white" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="84" y="54" font-size="26" font-weight="600" letter-spacing="-.7">Web &amp; tools</text>
+  <text x="28" y="117" font-size="22" fill="#d8e7ff">HTML</text>
+  <path d="M28 136H280" stroke="#304059"/>
+  <text x="28" y="170" font-size="22" fill="#d8e7ff">CSS</text>
+  <path d="M28 189H280" stroke="#304059"/>
+  <text x="28" y="223" font-size="22" fill="#d8e7ff">npm</text>
+  <path d="M28 242H280" stroke="#304059"/>
+  <text x="28" y="276" font-size="22" fill="#d8e7ff">Arduino</text>
+</g>
+
+</svg>
