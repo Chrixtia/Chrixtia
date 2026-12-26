@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310" height="80" viewBox="0 0 310 80">
+<style>
+  svg{font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#122344}
+  .panel{fill:#f2f6ff;stroke:#dbe4f7}
+  .muted{fill:#435a7d}.accent{fill:#245ad9}.line{stroke:#cedbf2}
+  .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;letter-spacing:1px}
+  @media(prefers-color-scheme:dark){
+    svg{fill:#f5f8ff}.panel{fill:#101a30;stroke:#233555}
+    .muted{fill:#b5c6e7}.accent{fill:#79acff}.line{stroke:#2a3c59}
+  }
+
+</style>
+<rect x="1" y="1" width="308" height="78" rx="23" class="panel"/>
+<g transform="translate(74 24) scale(1.32)" color="#6899ef"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 17L2 22 10 20C26 22 27 2 12 2 2 2 -1 11 4 17ZM7 11H9M11 11H13M15 11H17"/></g>
+<text x="120" y="50" font-size="29" font-weight="600" >Discord</text>
+</svg>
