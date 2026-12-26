@@ -1,4 +1,5 @@
-"""Update only the dated metrics in the local profile card."""
+"""Render the public calendar and repository metrics without third-party services."""
+import json
 import re
 from datetime import date, timedelta
 from pathlib import Path
@@ -17,22 +18,40 @@ def metrics(html):
         raise ValueError("Incomplete public GitHub calendar")
     end = max(days)
     recent = [days[end - timedelta(days=i)] for i in range(13, -1, -1)]
-    return int(total[1].replace(',', '')), end, recent
+    active = sum(days[end - timedelta(days=i)] > 0 for i in range(365))
+    return int(total[1].replace(",", "")), end, recent, active
 
 
-def render(total, end, recent):
+def public_repos():
+    repos = []
+    for page in range(1, 101):
+        url = f"https://api.github.com/users/Chrixtia/repos?type=owner&per_page=100&page={page}"
+        with urlopen(url, timeout=30) as response:
+            batch = json.load(response)
+        if not isinstance(batch, list):
+            raise ValueError("Invalid repository response")
+        repos.extend(repo for repo in batch if not repo["fork"])
+        if len(batch) < 100:
+            return len(repos), sum(repo["stargazers_count"] for repo in repos)
+    raise ValueError("Too many pages")
+
+
+def render(total, end, recent, active, repos, stars):
+    peak = max(recent)
     lines = [
-        f'<text x="32" y="134" font-size="62" font-weight="700" letter-spacing="-2">{total:,}</text>',
-        '<text x="34" y="170" font-size="23" fill="#dbeaff">Contributions · 1 year</text>',
-        f'<text x="34" y="205" font-size="21" fill="#aed0ff">Through {end:%b %d, %Y}</text>',
+        f'<text x="30" y="51" class="heading">GitHub activity</text>',
+        f'<text x="929" y="49" text-anchor="end" class="muted">Through {end:%b %d, %Y}</text>',
+        f'<text x="30" y="145" font-size="76" font-weight="700" letter-spacing="-3">{total:,}</text>',
+        '<text x="33" y="184" class="muted">Yearly contributions</text>',
+        '<text x="924" y="184" text-anchor="end" class="muted">Last 14 days</text>',
     ]
-    peak = max(1, max(recent))
-    for index, count in enumerate(recent):
-        height = max(4, round(116 * count / peak))
-        fill = 'url(#bars)' if count else '#52678c'
-        if count and count == peak:
-            fill = '#ffec26'
-        lines.append(f'<rect x="{344 + index * 28}" y="{169-height}" width="18" height="{height}" rx="9" fill="{fill}"><title>{count} contributions</title></rect>')
+    for i, value in enumerate(recent):
+        height = max(4, round(89 * value / max(peak, 1)))
+        color = 'peak' if value and value == peak else 'bar' if value else 'empty'
+        lines.append(f'<rect class="{color}" x="{409 + i*38}" y="{148-height}" width="22" height="{height}" rx="7"><title>{value} contributions</title></rect>')
+    for x, value, label in [(34, active, "Active days"), (363, repos, "Public repos"), (681, stars, "Stars earned")]:
+        lines.append(f'<text x="{x}" y="272" font-size="36" font-weight="700">{value:,}</text>')
+        lines.append(f'<text x="{x}" y="304" class="muted">{label}</text>')
     return '\n'.join(lines)
 
 
@@ -43,4 +62,4 @@ if __name__ == '__main__':
     start, end = '<!-- metrics -->', '<!-- /metrics -->'
     before, rest = path.read_text().split(start)
     _, after = rest.split(end)
-    path.write_text(before + start + '\n' + render(*data) + '\n' + end + after)
+    path.write_text(before + start + '\n' + render(*data, *public_repos()) + '\n' + end + after)

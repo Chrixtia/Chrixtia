@@ -1,38 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 236" width="770" height="236" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
-<linearGradient id="frost" x2=".7" y2="1">
-  <stop stop-color="#172942" stop-opacity=".89"/>
-  <stop offset="1" stop-color="#080e1a" stop-opacity=".87"/>
-</linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336">
 <style>
-  @media (prefers-reduced-motion: no-preference) {
-    rect[rx="9"] { animation: appear .85s ease-out; }
-    @keyframes appear { from { opacity: .4; transform: translateY(3px); } }
+  svg {font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#162344}
+  .panel{fill:#f2f6ff;stroke:#dbe4f7}
+  .heading{font-size:31px;font-weight:700;letter-spacing:-.7px}
+  .muted{font-size:25px;fill:#495e80}
+  .bar{fill:#376bfa}.peak{fill:#f08224}.empty{fill:#afbed8}
+  .line{stroke:#cedbf2}
+  @media(prefers-color-scheme:dark){
+    svg{fill:#f5f8ff}.panel{fill:#101a30;stroke:#233555}.muted{fill:#b5c6e7}
+    .bar{fill:#70a7ff}.peak{fill:#ffac58}.empty{fill:#43547c}.line{stroke:#2a3c59}
   }
 </style>
-<linearGradient id="bars" x2="0" y2="1"><stop stop-color="#38e3e9"/><stop offset="1" stop-color="#008ebd"/></linearGradient>
-<rect x="1" y="1" width="768" height="234" rx="30" fill="url(#frost)" stroke="#a9cbff" stroke-opacity=".18" stroke-width="1.4"/>
-<path transform="translate(32 24) scale(1.35)" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-<text x="77" y="50" font-size="27" font-weight="600">GitHub activity</text>
-<text x="345" y="204" font-size="21" fill="#c5dbff">Daily contributions · 14 days</text>
-<path d="M346 53H727M346 111H727M346 169H727" stroke="#bbdcff" stroke-opacity=".17"/>
-<path d="M707 38L725 20M708 20H725V37" stroke="#00cedc" fill="none" stroke-width="3" stroke-linecap="round"/>
+<rect x="1" y="1" width="958" height="334" rx="30" class="panel"/>
+<path d="M32 214H928 M326 239V308 M644 239V308" class="line"/>
 <!-- metrics -->
-<text x="32" y="134" font-size="62" font-weight="700" letter-spacing="-2">763</text>
-<text x="34" y="170" font-size="23" fill="#dbeaff">Contributions · 1 year</text>
-<text x="34" y="205" font-size="21" fill="#aed0ff">Through Dec 26, 2026</text>
-<rect x="344" y="165" width="18" height="4" rx="9" fill="#52678c"><title>0 contributions</title></rect>
-<rect x="372" y="165" width="18" height="4" rx="9" fill="url(#bars)"><title>4 contributions</title></rect>
-<rect x="400" y="159" width="18" height="10" rx="9" fill="url(#bars)"><title>11 contributions</title></rect>
-<rect x="428" y="165" width="18" height="4" rx="9" fill="#52678c"><title>0 contributions</title></rect>
-<rect x="456" y="164" width="18" height="5" rx="9" fill="url(#bars)"><title>6 contributions</title></rect>
-<rect x="484" y="152" width="18" height="17" rx="9" fill="url(#bars)"><title>19 contributions</title></rect>
-<rect x="512" y="133" width="18" height="36" rx="9" fill="url(#bars)"><title>40 contributions</title></rect>
-<rect x="540" y="107" width="18" height="62" rx="9" fill="url(#bars)"><title>69 contributions</title></rect>
-<rect x="568" y="89" width="18" height="80" rx="9" fill="url(#bars)"><title>89 contributions</title></rect>
-<rect x="596" y="79" width="18" height="90" rx="9" fill="url(#bars)"><title>100 contributions</title></rect>
-<rect x="624" y="53" width="18" height="116" rx="9" fill="#ffec26"><title>129 contributions</title></rect>
-<rect x="652" y="122" width="18" height="47" rx="9" fill="url(#bars)"><title>52 contributions</title></rect>
-<rect x="680" y="132" width="18" height="37" rx="9" fill="url(#bars)"><title>41 contributions</title></rect>
-<rect x="708" y="165" width="18" height="4" rx="9" fill="url(#bars)"><title>3 contributions</title></rect>
+<text x="30" y="51" class="heading">GitHub activity</text>
+<text x="929" y="49" text-anchor="end" class="muted">Through Dec 26, 2026</text>
+<text x="30" y="145" font-size="76" font-weight="700" letter-spacing="-3">763</text>
+<text x="33" y="184" class="muted">Yearly contributions</text>
+<text x="924" y="184" text-anchor="end" class="muted">Last 14 days</text>
+<rect class="empty" x="409" y="144" width="22" height="4" rx="7"><title>0 contributions</title></rect>
+<rect class="bar" x="447" y="144" width="22" height="4" rx="7"><title>4 contributions</title></rect>
+<rect class="bar" x="485" y="140" width="22" height="8" rx="7"><title>11 contributions</title></rect>
+<rect class="empty" x="523" y="144" width="22" height="4" rx="7"><title>0 contributions</title></rect>
+<rect class="bar" x="561" y="144" width="22" height="4" rx="7"><title>6 contributions</title></rect>
+<rect class="bar" x="599" y="135" width="22" height="13" rx="7"><title>19 contributions</title></rect>
+<rect class="bar" x="637" y="120" width="22" height="28" rx="7"><title>40 contributions</title></rect>
+<rect class="bar" x="675" y="100" width="22" height="48" rx="7"><title>69 contributions</title></rect>
+<rect class="bar" x="713" y="87" width="22" height="61" rx="7"><title>89 contributions</title></rect>
+<rect class="bar" x="751" y="79" width="22" height="69" rx="7"><title>100 contributions</title></rect>
+<rect class="peak" x="789" y="59" width="22" height="89" rx="7"><title>129 contributions</title></rect>
+<rect class="bar" x="827" y="112" width="22" height="36" rx="7"><title>52 contributions</title></rect>
+<rect class="bar" x="865" y="120" width="22" height="28" rx="7"><title>41 contributions</title></rect>
+<rect class="bar" x="903" y="144" width="22" height="4" rx="7"><title>3 contributions</title></rect>
+<text x="34" y="272" font-size="36" font-weight="700">47</text>
+<text x="34" y="304" class="muted">Active days</text>
+<text x="363" y="272" font-size="36" font-weight="700">5</text>
+<text x="363" y="304" class="muted">Public repos</text>
+<text x="681" y="272" font-size="36" font-weight="700">118</text>
+<text x="681" y="304" class="muted">Stars earned</text>
 <!-- /metrics -->
 </svg>
