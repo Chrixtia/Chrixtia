@@ -1,28 +1,33 @@
-<div align="center">
+<a href="https://bocchi.rocks/tv/character/ryo.html"><img align="right" width="20%" src="https://bocchi.rocks/tv/assets/img/page/character/ryo/main.png" alt="Ryo Yamada, bassist of Kessoku Band" /></a>
 
-<!-- Y2K NAVIGATION BUTTONS -->
-<p align="center">
-  <a href="https://discord.com/users/1443584667235389623"><img src="https://img.shields.io/badge/Discord-00fd03?style=for-the-badge&logo=discord&logoColor=000000" alt="Discord" /></a>
-  <a href="mailto:christian.pangan.viente@gmail.com"><img src="https://img.shields.io/badge/Email-ff66c4?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-00fd03?style=for-the-badge&logo=About.me&logoColor=000000" alt="Portfolio" /></a>
-</p>
+<sub>🔹　結束バンド　 /　 山田リョウ　 /　 BASS</sub>
 
----
+<h1>Christian V.</h1>
 
-<!-- MAIN HEADER -->
-<br />
-<img src="https://i.ibb.co/JwYdR4pY/Christian-V-1.png" alt="Christian V - Backend Developer" width="600px">
-<br />
+**Backend developer**　 · 　@Chrixtia
 
-<!-- TECH STACK SECTION -->
+[Projects](https://github.com/Chrixtia?tab=repositories)　 · 　[Discord](https://discord.com/users/1443584667235389623)　 · 　[Email](mailto:christian.pangan.viente@gmail.com)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,typescript,mongodb,expressjs,npm,discordjs,python,lua,arduino,html,css&theme=dark" alt="Tech Stack" />
-</p>
+<br>
 
----
+<sub>01　 /　 THE SETLIST</sub>
 
-<!-- SYSTEM METRICS / GRAPHICS GRID -->
+**Languages**<br>
+TypeScript, JavaScript, Python, Lua
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chrixtia&theme=holi&animation=sequence&name=Christian+V&title_color=ffffff&text_color=ffffff&bg_color=d957db&border_color=ffffff&icon_color=18ec3b&chart_color=18ec3b" alt="Profile Details" width="750px" />
-</div>
+**Backend**<br>
+Node.js, Express, MongoDB, discord.js
+
+**Tools & web**<br>
+npm, Arduino, HTML, CSS
+
+<br clear="right">
+
+<sub>02　 /　 ACTIVITY</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chrixtia&amp;theme=tokyonight">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chrixtia&amp;theme=github" alt="Chrixtia’s GitHub contributions over the past year">
+</picture>
+
+<p align="center"><sub>ぼっち・ざ・ろっく！　 · 　<a href="https://bocchi.rocks/tv/character/ryo.html">Ryo Yamada</a>　 · 　©はまじあき／芳文社・アニプレックス</sub></p>
