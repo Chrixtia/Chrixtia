@@ -1,5 +1,8 @@
 <p align="center">
-  <img width="100%" src="./assets/profile.svg" alt="Christian V. · Backend Developer · @Chrixtia">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-static.svg">
+    <img width="100%" src="./assets/profile.svg" alt="Christian V. · Backend Developer · @Chrixtia">
+  </picture>
 </p>
 
 <p align="center">

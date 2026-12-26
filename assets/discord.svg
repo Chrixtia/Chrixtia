@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 82" width="310" height="82" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
-<linearGradient id="frost" x2=".7" y2="1">
-  <stop stop-color="#172942" stop-opacity=".89"/>
-  <stop offset="1" stop-color="#080e1a" stop-opacity=".87"/>
-</linearGradient>
-<rect x="1" y="1" width="308" height="80" rx="40" fill="url(#frost)" stroke="#a9cbff" stroke-opacity=".18" stroke-width="1.4"/>
-<path transform="translate(74 25) scale(1.15)" d="M5 20L3 25 11 22C31 25 31 2 14 2 2 2 -2 13 5 20ZM9 12H9.2M14 12H14.2M19 12H19.2" fill="none" stroke="#22d7e4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="121" y="51" font-size="28" font-weight="600">Discord</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="80" viewBox="0 0 310 80" font-family="Arial, Helvetica, sans-serif" fill="white">
+<defs><pattern id="grain" width="37" height="29" patternUnits="userSpaceOnUse"><path stroke="black" opacity=".25" d="M2 4h1m6 8h1m10 4h2m9 9h1M27 3h1M4 24h1"/></pattern></defs>
+<rect width="310" height="80" fill="#ffed00"/><rect width="310" height="80" fill="url(#grain)"/>
+<text x="13" y="24" font-family="monospace" font-weight="bold" font-size="16" fill="black">02</text>
+<text x="83.0" y="53" font-size="34" font-weight="900" fill="black" textLength="122" lengthAdjust="spacingAndGlyphs">DISCORD</text>
+<path transform="translate(219.0 30)" d="M0 19L19 0H1M19 0V18" fill="none" stroke="#000" stroke-width="4"/>
 </svg>

@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 82" width="310" height="82" fill="#071324" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
-<rect x="1" y="1" width="308" height="80" rx="40" fill="#00cedc" fill-opacity=".96" stroke="#a9cbff" stroke-opacity=".18" stroke-width="1.4"/>
-<path transform="translate(70 25) scale(1.15)" d="M2 8V5Q2 3 4 3H10L13 7H24Q26 7 26 9V21Q26 23 24 23H4Q2 23 2 21ZM2 10H26" fill="none" stroke="#071324" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="117" y="51" font-size="28" font-weight="600">Projects</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="80" viewBox="0 0 310 80" font-family="Arial, Helvetica, sans-serif" fill="white">
+<defs><pattern id="grain" width="37" height="29" patternUnits="userSpaceOnUse"><path stroke="black" opacity=".25" d="M2 4h1m6 8h1m10 4h2m9 9h1M27 3h1M4 24h1"/></pattern></defs>
+<rect width="310" height="80" fill="#ffed00"/><rect width="310" height="80" fill="url(#grain)"/>
+<text x="13" y="24" font-family="monospace" font-weight="bold" font-size="16" fill="black">01</text>
+<text x="77.0" y="53" font-size="34" font-weight="900" fill="black" textLength="134" lengthAdjust="spacingAndGlyphs">PROJECTS</text>
+<path transform="translate(225.0 30)" d="M0 19L19 0H1M19 0V18" fill="none" stroke="#000" stroke-width="4"/>
 </svg>

@@ -1,39 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 262" width="960" height="262" fill="white" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" font-family="Arial, Helvetica, sans-serif" fill="white">
 <style>
-  @media (prefers-reduced-motion: no-preference) {
-    .terminal { animation: settle 1.1s ease-out; }
-    @keyframes settle { from { transform: translateY(7px); opacity: .72; } }
-  }
+@media (prefers-reduced-motion: no-preference) {
+  .ticker { animation: slide 6s linear infinite }
+  .float { animation: drift 6s ease-in-out infinite }
+  .marks { animation: drift 3s ease-in-out -1s infinite }
+  .eyes { transform-origin: 80px 83px; animation: blink 6s infinite }
+  @keyframes slide { to { transform: translateX(-144px) } }
+  @keyframes drift { 50% { transform: translateY(-9px) } }
+  @keyframes blink { 0%,44%,49%,100% { transform: scaleY(1) } 46%,47% { transform: scaleY(.09) } }
+}
 </style>
 <defs>
-  <linearGradient id="sky" x2="1" y2=".25">
-    <stop stop-color="#03060c" stop-opacity=".96"/>
-    <stop offset=".62" stop-color="#0a1428" stop-opacity=".93"/>
-    <stop offset="1" stop-color="#122848" stop-opacity=".9"/>
-  </linearGradient>
-  <radialGradient id="mist">
-    <stop stop-color="#3975c4" stop-opacity=".7"/>
-    <stop offset="1" stop-color="#4888ff" stop-opacity="0"/>
-  </radialGradient>
-  <clipPath id="panel"><rect x="1" y="1" width="958" height="260" rx="36"/></clipPath>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#426398"/></pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#54faff" opacity=".2"/></pattern>
 </defs>
-<g clip-path="url(#panel)">
-  <rect width="960" height="262" fill="url(#sky)"/>
-  <ellipse cx="790" cy="45" rx="316" ry="260" fill="url(#mist)" opacity=".55"/>
-  <text x="482" y="181" font-size="208" font-weight="900" letter-spacing="-17" stroke="#b4ceff" stroke-opacity=".26" stroke-width="1.4" fill="none">CV.</text>
-  <path d="M31 62V26H68M929 137V171H895" stroke="#00d2df" stroke-width="2" fill="none"/>
-  <text x="54" y="65" fill="#ffec26" font-family="monospace" font-weight="bold" letter-spacing="1.4" font-size="24">@Chrixtia</text>
-  <text x="48" y="149" font-size="79" letter-spacing="-3" font-weight="700">Christian V.</text>
-  <rect y="185" width="960" height="49" fill="#00cedc"/>
-  <text x="52" y="219" fill="#03070d" font-size="27" font-weight="800" letter-spacing="1.2">BACKEND DEVELOPER</text>
-  <path d="M888 198l12 12-12 12M904 198l12 12-12 12" fill="none" stroke="#051127" stroke-width="4"/>
+<rect width="960" height="358" fill="#030304"/>
+<text x="425" y="218" font-size="249" font-weight="900" fill="none" stroke="#434550" letter-spacing="-15">CV.</text>
+<circle cx="718" cy="169" r="148" fill="url(#dots)"/>
+<g class="marks" font-family="monospace" font-weight="bold">
+  <text transform="translate(507 66) rotate(-18)" fill="#00cbd6" font-size="25">&lt;/&gt;</text>
+  <text transform="translate(871 116) rotate(15)" fill="#ec2794" font-size="27">{ }</text>
+  <text x="575" y="191" fill="#ffed00" font-size="28">#</text>
+  <path d="M848 33v30m-15-15h30M536 116v16m-8-8h16" stroke="#ffed00" stroke-width="3"/>
 </g>
-<g transform="translate(33 0)">
-<g class="terminal">
-  <rect x="694" y="65" width="148" height="148" rx="38" fill="#00d2df"/>
-  <rect x="689" y="60" width="148" height="148" rx="38" fill="#101f3a" fill-opacity=".94" stroke="#c4e6ff" stroke-opacity=".34" stroke-width="2"/>
-  <path d="M727 104L761 134 727 164" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772 164H803" stroke="#ffed27" stroke-width="11" stroke-linecap="round"/>
-</g>
+<path d="M31 66V27H73M429 167V201H393" stroke="#00d1df" stroke-width="2" fill="none"/>
+<text x="55" y="64" font-size="24" fill="#00d1df" font-weight="bold" font-family="monospace">@Chrixtia</text>
+<text x="48" y="165" font-size="108" font-weight="900" fill="#ffed00" textLength="407" lengthAdjust="spacingAndGlyphs">CHRI<tspan fill="none" stroke="#ffed00" stroke-width="2">ST</tspan>IAN V.</text>
+<g class="ticker"><text x="0" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="144" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="288" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="432" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="576" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="720" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="864" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="1008" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text><text x="1152" y="249" font-size="22" font-weight="900" fill="#00d1df" textLength="134" lengthAdjust="spacingAndGlyphs">CHRiXTiA  /</text></g>
+<path d="M0 249H960V310H0Z" fill="#00d1df"/>
+<text x="79" y="292" font-size="36" font-weight="900" fill="#030304" textLength="325" lengthAdjust="spacingAndGlyphs">BACKEND DEVELOPER</text>
+<path d="M53 267l-13 13 13 13M905 267l13 13-13 13" stroke="black" stroke-width="5" fill="none"/>
+<g class="float">
+ <g transform="translate(610 61) rotate(-7 105 120)" stroke="#050915" stroke-linejoin="round" stroke-width="4">
+  <path d="M195 184C286 206 263 282 196 269Q115 253 76 243" fill="none" stroke="#00d1df" stroke-width="9"/>
+  <path d="M195 184C286 206 263 282 196 269Q115 253 76 243" fill="none" stroke="#0d1426" stroke-width="5"/>
+  <path d="M-4 21L39 -2H212V202L163 225H-4Z" fill="#00d1df" stroke="#00d1df" stroke-width="8"/>
+  <path d="M0 20L39 -5H208L168 20Z" fill="#adcaff"/>
+  <path d="M168 20L208 -5V197L168 220Z" fill="#243960"/>
+  <path d="M180 56l16-10m-16 20 16-10m-16 20 16-10m-16 20 16-10"/>
+  <rect y="20" width="168" height="200" rx="10" fill="#668ad1"/>
+  <rect x="2" y="22" width="160" height="190" rx="8" fill="#91b3ec" stroke="none"/>
+  <rect x="13" y="35" width="142" height="112" rx="20" fill="#486aaf"/>
+  <rect x="20" y="42" width="128" height="100" rx="17" fill="#070e1e"/>
+  <g class="eyes" fill="#5afffa" stroke="none"><rect x="52" y="70" width="12" height="26"/><rect x="102" y="70" width="12" height="26"/></g>
+  <path d="M64 106v7h38v-7" stroke="#5afffa" stroke-width="6" fill="none"/>
+  <rect x="20" y="42" width="128" height="100" rx="17" fill="url(#scan)"/>
+  <path d="M17 191H150M85 168H147" stroke-width="6"/>
+  <circle cx="28" cy="168" r="8" fill="#ffed00"/>
+  <path d="M-2 218H164L137 248H-29Z" fill="#c0d6fa"/>
+  <path d="M-29 248H137L164 218V229L137 259H-29Z" fill="#4667a1"/>
+  <g stroke="#233461" stroke-width="5"><g transform="translate(-8 226)"><path d="M16 0h9" /><path d="M30 0h9" /><path d="M44 0h9" /><path d="M58 0h9" /><path d="M72 0h9" /><path d="M86 0h9" /><path d="M100 0h9" /><path d="M114 0h9" /><path d="M128 0h9" /><path d="M142 0h9" /></g><g transform="translate(-15 234)"><path d="M16 0h9" /><path d="M30 0h9" /><path d="M44 0h9" /><path d="M58 0h9" /><path d="M72 0h9" /><path d="M86 0h9" /><path d="M100 0h9" /><path d="M114 0h9" /><path d="M128 0h9" /><path d="M142 0h9" /></g><path d="M14 241h78"/></g>
+ </g>
 </g>
 </svg>
